@@ -62,7 +62,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/telemetry-stats.svg" alt="ASKCODER15 GitHub Telemetry & Language Matrix" width="100%" />
+  <img src="./assets/reactor-hud.svg?v=2" alt="ASKCODER15 Neural Reactor Core Telemetry" width="100%" />
 </p>
 
 <p align="center">
