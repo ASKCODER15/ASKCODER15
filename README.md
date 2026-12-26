@@ -62,8 +62,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ASKCODER15&show_icons=true&bg_color=070406&title_color=FF1E2D&text_color=E4E4E7&icon_color=FF1E2D&border_color=FF1E2D&hide_border=false" height="175" alt="ASKCODER15 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASKCODER15&layout=compact&bg_color=070406&title_color=FF1E2D&text_color=E4E4E7&border_color=FF1E2D&hide_border=false" height="175" alt="ASKCODER15 Top Languages" />
+  <img src="./assets/telemetry-stats.svg" alt="ASKCODER15 GitHub Telemetry & Language Matrix" width="100%" />
 </p>
 
 <p align="center">
